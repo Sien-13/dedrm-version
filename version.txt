@@ -1,13 +1,14 @@
-version: 2.4
+version: 10.0
 text->
 버전 업데이트가 있습니다!
 레거시 킨들 사용하실 분은 업데이트하시면 안됩니다!
 
-마소 킨들 업데이트
-https://drive.google.com/file/d/1-8brjYbpa-6V07F-VgiZW6a0gWX86l6r/view?usp=sharing
+마소 킨들
+https://github.com/DACCHI0221/kindle-extractor/releases
 
 레거시 킨들
 https://drive.google.com/file/d/10LVUk42nMcod4Aap2dnb1aEYR9VocSOv/view?usp=sharing
 
 수정내역:
-- Microsoft Kindle 1.1.5634 버전 지원
+- Rust 기반으로 교체
+- '실행 파일.bat'을 다운해서 실행하면 자동으로 설치되며, 업데이트도 내부에서 자동으로 진행되도록 변경
